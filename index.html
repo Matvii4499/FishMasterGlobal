@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FishMaster</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="topbar">
+    <a href="#home" class="brand" onclick="openTab('home', event)">
+      <img src="" alt="FishMaster" class="brand-logo" onerror="this.style.display='none'">
+      <span>FishMaster</span>
+    </a>
+
+    <nav class="menu">
+      <button type="button" class="menu-btn active" data-tab="home" onclick="openTab('home')">
+        <span class="lang" data-uk="головна" data-en="Home">головна</span>
+      </button>
+      <button type="button" class="menu-btn" data-tab="feed" onclick="openTab('feed')">
+        <span class="lang" data-uk="Корм" data-en="Feed">Корм</span>
+      </button>
+      <button type="button" class="menu-btn" data-tab="tips" onclick="openTab('tips')">
+        <span class="lang" data-uk="поради з прив'язкою до погоди та сезону" data-en="tips tailored to the weather and season">
+          поради з прив'язкою до погоди та сезону
+        </span>
+      </button>
+      <button type="button" class="menu-btn" data-tab="photos" onclick="openTab('photos')">
+        <span class="lang" data-uk="Фотки риб" data-en="Photos of fish">Фотки риб</span>
+      </button>
+      <button type="button" class="menu-btn" data-tab="reviews" onclick="openTab('reviews')">
+        <span class="lang" data-uk="відгуки" data-en="reviews">відгуки</span>
+      </button>
+    </nav>
+
+    <div class="lang-box">
+      <button type="button" id="lang-uk" class="lang-btn active" onclick="setLang('uk')">UA</button>
+      <button type="button" id="lang-en" class="lang-btn" onclick="setLang('en')">EN</button>
+    </div>
+  </header>
+
+  <main class="wrap">
+
+    <!-- Головна -->
+    <section id="tab-home" class="tab-panel active">
+      <div class="about-box">
+        <h1 class="lang" data-uk="про наш сайт" data-en="about our site">про наш сайт</h1>
+        <p class="lang"
+           data-uk="Сайт FishMaster для тих, хто любить риболовлю: тут є підбір корму під рибу, поради по погоді та сезону, фотки риб і відгуки."
+           data-en="FishMaster is a site for fishing fans: bait by fish species, weather and season tips, fish photos, and reviews.">
+          Сайт FishMaster для тих, хто любить риболовлю: тут є підбір корму під рибу, поради по погоді та сезону, фотки риб і відгуки.
+        </p>
+      </div>
+    </section>
+
+    <!-- Корм -->
+    <section id="tab-feed" class="tab-panel">
+      <div class="feed-grid">
+        <div class="feed-col">
+          <p class="feed-title lang"
+             data-uk="риба- для неї краще цей корм"
+             data-en="fish - this feed is better for it">
+            риба- для неї краще цей корм
+          </p>
+          <div class="photo-placeholder">(фото)</div>
+        </div>
+
+        <div class="feed-col">
+          <p class="feed-title lang"
+             data-uk="риба- для неї краще цей корм"
+             data-en="fish - this feed is better for it">
+            риба- для неї краще цей корм
+          </p>
+          <div class="photo-placeholder">(фото)</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Поради -->
+    <section id="tab-tips" class="tab-panel">
+      <div class="tips-controls">
+        <button type="button" class="season-btn active" onclick="showSeason('spring', this)">
+          <span class="lang" data-uk="Весна" data-en="Spring">Весна</span>
+        </button>
+        <button type="button" class="season-btn" onclick="showSeason('summer', this)">
+          <span class="lang" data-uk="Літо" data-en="Summer">Літо</span>
+        </button>
+        <button type="button" class="season-btn" onclick="showSeason('autumn', this)">
+          <span class="lang" data-uk="Осінь" data-en="Autumn">Осінь</span>
+        </button>
+      </div>
+
+      <div id="tips-text" class="tips-box">
+        <p class="lang" data-uk="текст" data-en="text">текст</p>
+      </div>
+    </section>
+
+    <!-- Фотки риб -->
+    <section id="tab-photos" class="tab-panel">
+      <div class="fish-grid" id="fish-list"></div>
+    </section>
+
+    <!-- Відгуки -->
+    <section id="tab-reviews" class="tab-panel">
+      <form class="review-form" id="review-form" onsubmit="sendReview(event)">
+        <input type="text" id="name-input" class="inp-name" required
+               placeholder="ім'я" data-ph-uk="ім'я" data-ph-en="name">
+        <input type="email" id="email-input" class="inp-email"
+               placeholder="Почта(не обов'язково)" data-ph-uk="Почта(не обов'язково)" data-ph-en="Email (optional)">
+        <textarea id="comment-input" class="inp-comment" required
+                  placeholder="коментар" data-ph-uk="коментар" data-ph-en="comment"></textarea>
+        <button type="submit" class="btn-send lang"
+                data-uk="Додати коментар" data-en="Add comment">
+          Додати коментар
+        </button>
+      </form>
+
+      <div class="comments-area">
+        <div class="comments-heading lang"
+             data-uk="коментарії людей" data-en="people's comments">
+          коментарії людей
+        </div>
+        <div id="comments-list"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
