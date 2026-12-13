@@ -1,0 +1,322 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #090d16;
+  color: #f4f7fb;
+}
+
+/* Шапка */
+.topbar {
+  background-color: #111827;
+  border-bottom: 2px solid #00f0ff;
+  padding: 10px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #00f0ff;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 20px;
+  text-shadow: 0 0 8px #00f0ff;
+}
+
+.menu {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.menu-btn {
+  background-color: #1b2436;
+  color: #e5e7eb;
+  border: 1px solid #38bdf8;
+  border-radius: 16px;
+  padding: 6px 12px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.menu-btn:hover {
+  border-color: #ff2e93;
+  color: #ff77ba;
+  box-shadow: 0 0 8px rgba(255, 46, 147, 0.5);
+}
+
+.menu-btn.active {
+  background-color: #00f0ff;
+  color: #081018;
+  border-color: #00f0ff;
+  font-weight: bold;
+  box-shadow: 0 0 10px #00f0ff;
+}
+
+/* Перемикач мови */
+.lang-box {
+  display: flex;
+  gap: 4px;
+}
+
+.lang-btn {
+  background-color: #1b2436;
+  color: #cbd5e1;
+  border: 1px solid #a3ff12;
+  border-radius: 12px;
+  padding: 5px 9px;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.lang-btn.active {
+  background-color: #a3ff12;
+  color: #091105;
+  font-weight: bold;
+  box-shadow: 0 0 8px #a3ff12;
+}
+
+/* Основний блок */
+.wrap {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 20px 16px 40px;
+}
+
+.tab-panel {
+  display: none;
+}
+
+.tab-panel.active {
+  display: block;
+}
+
+/* Головна */
+.about-box {
+  background-color: #10192b;
+  border: 1px solid #00f0ff;
+  border-radius: 10px;
+  padding: 22px;
+  min-height: 360px;
+  box-shadow: 0 0 14px rgba(0, 240, 255, 0.15);
+}
+
+.about-box h1 {
+  margin-top: 0;
+  font-size: 24px;
+  color: #a3ff12;
+  text-shadow: 0 0 8px rgba(163, 255, 18, 0.45);
+}
+
+/* Корм */
+.feed-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px;
+}
+
+@media (max-width: 700px) {
+  .feed-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.feed-col {
+  background-color: #10192b;
+  border: 1px solid #38bdf8;
+  border-radius: 10px;
+  padding: 16px;
+}
+
+.feed-title {
+  margin: 0 0 14px;
+  font-size: 18px;
+  color: #f8fafc;
+}
+
+.photo-placeholder {
+  background-color: #182236;
+  border: 1px dashed #ff2e93;
+  border-radius: 8px;
+  height: 260px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ff77ba;
+  font-size: 18px;
+  box-shadow: inset 0 0 12px rgba(255, 46, 147, 0.15);
+}
+
+/* Поради */
+.tips-controls {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 14px;
+  flex-wrap: wrap;
+}
+
+.season-btn {
+  background-color: #162033;
+  color: #e2e8f0;
+  border: 1px solid #00f0ff;
+  border-radius: 14px;
+  padding: 6px 12px;
+  cursor: pointer;
+}
+
+.season-btn.active {
+  background-color: #ff2e93;
+  color: #ffffff;
+  border-color: #ff2e93;
+  box-shadow: 0 0 10px #ff2e93;
+}
+
+.tips-box {
+  background-color: #10192b;
+  border: 1px solid #a3ff12;
+  border-radius: 10px;
+  padding: 20px;
+  min-height: 280px;
+  font-size: 17px;
+  box-shadow: 0 0 12px rgba(163, 255, 18, 0.12);
+}
+
+/* Фотки риб */
+.fish-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+@media (max-width: 700px) {
+  .fish-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.fish-card {
+  background-color: #10192b;
+  border: 1px solid #00f0ff;
+  border-radius: 10px;
+  padding: 14px;
+}
+
+.fish-card-title {
+  margin-bottom: 8px;
+  color: #00f0ff;
+  font-size: 16px;
+}
+
+.fish-card-photo {
+  background-color: #182236;
+  border: 1px solid #2b3a55;
+  border-radius: 8px;
+  height: 180px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #cbd5e1;
+  font-size: 17px;
+}
+
+/* Відгуки */
+.review-form {
+  background-color: #10192b;
+  border: 1px solid #00f0ff;
+  border-radius: 10px;
+  padding: 16px;
+  max-width: 420px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.inp-name {
+  background-color: #6df9ff;
+  color: #07131a;
+  border: none;
+  border-radius: 10px;
+  padding: 11px 12px;
+  font-size: 15px;
+  box-shadow: 0 0 10px rgba(109, 249, 255, 0.45);
+}
+
+.inp-email {
+  background-color: #00d8ff;
+  color: #07131a;
+  border: none;
+  border-radius: 10px;
+  padding: 11px 12px;
+  font-size: 15px;
+  box-shadow: 0 0 10px rgba(0, 216, 255, 0.45);
+}
+
+.inp-comment {
+  background-color: #4deeea;
+  color: #07131a;
+  border: none;
+  border-radius: 12px;
+  padding: 11px 12px;
+  font-size: 15px;
+  min-height: 110px;
+  resize: vertical;
+  font-family: Arial, Helvetica, sans-serif;
+  box-shadow: 0 0 10px rgba(77, 238, 234, 0.4);
+}
+
+.btn-send {
+  align-self: flex-start;
+  background-color: #a3ff12;
+  color: #091105;
+  border: none;
+  border-radius: 10px;
+  padding: 9px 16px;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 0 10px rgba(163, 255, 18, 0.55);
+}
+
+.comments-area {
+  background-color: #1b2232;
+  border: 1px solid #ff2e93;
+  border-radius: 10px;
+  padding: 18px;
+  min-height: 240px;
+}
+
+.comments-heading {
+  display: inline-block;
+  background-color: #262f45;
+  border: 1px solid #ff2e93;
+  color: #ff85c0;
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-size: 16px;
+  margin-bottom: 14px;
+}
+
+.comment-card {
+  background-color: #0e1524;
+  border-left: 3px solid #00f0ff;
+  padding: 10px 12px;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+
+.comment-author {
+  font-weight: bold;
+  color: #a3ff12;
+  margin-bottom: 4px;
+  font-size: 14px;
+}
