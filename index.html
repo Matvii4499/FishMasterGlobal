@@ -8,7 +8,7 @@
 </head>
 <body>
   <header>
-    <a class="brand" href="#home">FishMaster</a>
+    <a class="brand" href="#home">🎣 FishMaster</a>
     <nav>
       <a href="#home" data-uk="Головна" data-en="Home">Головна</a>
       <a href="#feed" data-uk="Корм" data-en="Bait">Корм</a>
@@ -44,20 +44,44 @@
         </g>
       </svg>
       <h1 data-uk="Про наш сайт" data-en="About our site">Про наш сайт</h1>
-      <p data-uk="FishMaster для тих, хто любить риболовлю: корм під кожну рибу та фотки риб."
-         data-en="FishMaster is for fishing fans: bait for each fish and fish photos.">FishMaster для тих, хто любить риболовлю: корм під кожну рибу та фотки риб.</p>
+      <p class="lead" data-uk="FishMaster — для тих, хто любить риболовлю: підбір корму під кожну рибу та галерея ваших трофеїв."
+         data-en="FishMaster is for fishing fans: the right bait for every fish, plus a gallery for your catches.">FishMaster — для тих, хто любить риболовлю: підбір корму під кожну рибу та галерея ваших трофеїв.</p>
+      <div class="features">
+        <a class="feature-card" href="#feed">
+          <span class="ic">🪱</span>
+          <span data-uk="Підбір корму" data-en="Bait guide">Підбір корму</span>
+        </a>
+        <a class="feature-card" href="#photos">
+          <span class="ic">📸</span>
+          <span data-uk="Ваші трофеї" data-en="Your catches">Ваші трофеї</span>
+        </a>
+        <a class="feature-card" href="#feed">
+          <span class="ic">🐟</span>
+          <span data-uk="6 видів риб" data-en="6 fish species">6 видів риб</span>
+        </a>
+      </div>
     </section>
 
     <section id="feed">
       <h1 data-uk="Корм" data-en="Bait">Корм</h1>
+      <p class="lead" data-uk="Оберіть рибу — і дізнайтесь, на що вона найкраще клює."
+         data-en="Pick a fish and see what it bites best on.">Оберіть рибу — і дізнайтесь, на що вона найкраще клює.</p>
       <div id="feed-list" class="grid"></div>
     </section>
 
     <section id="photos">
       <h1 data-uk="Фотки риб" data-en="Fish photos">Фотки риб</h1>
+      <p class="lead" data-uk="Галерея спійманих трофеїв. Додайте фото своєї риби — хай усі бачать!"
+         data-en="A gallery of caught fish. Add a photo of yours for everyone to see!">Галерея спійманих трофеїв. Додайте фото своєї риби — хай усі бачать!</p>
       <div id="photo-list" class="grid"></div>
     </section>
   </main>
+
+  <footer>
+    <div class="wrap">
+      <p data-uk="© 2026 FishMaster — зроблено для рибалок" data-en="© 2026 FishMaster — made for anglers">© 2026 FishMaster — зроблено для рибалок</p>
+    </div>
+  </footer>
 
   <script src="script.js"></script>
 </body>
